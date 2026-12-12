@@ -1,0 +1,6 @@
+{
+  "name": "SmartBoard",
+  "description": "Full-featured interactive teaching whiteboard with 2D/3D shapes, geometry tools, formulas, PDF annotation, classroom widgets, live class sync, and AI handwriting OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
